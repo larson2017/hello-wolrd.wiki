@@ -1,0 +1,3 @@
+Welcome to the hello-wolrd wiki!
+
+  <!-- TAB  img[src="<Copy Path>"]   h1{Обычный заголовок}+p*2(lorem27)  EMMET  p{Простой список}+ul.spisok>li.ok*7>a[href="#"](lorem2)   http://docs.emmet.io/cheat-sheet/  EMMET-->
